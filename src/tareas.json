@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Estudiar React",
+    "description": "Revisar hooks, componentes y el ciclo de vida."
+  },
+  {
+    "title": "Hacer ejercicio",
+    "description": "Entrenamiento de 30 minutos de cardio."
+  },
+  {
+    "title": "Leer un libro",
+    "description": "Avanzar al menos 20 páginas."
+  },
+  {
+    "title": "Organizar escritorio",
+    "description": "Limpiar y ordenar los cables y documentos."
+  },
+  {
+    "title": "Practicar JavaScript",
+    "description": "Resolver 3 ejercicios de lógica."
+  },
+  {
+    "title": "Preparar la cena",
+    "description": "Cocinar algo saludable."
+  }
+]

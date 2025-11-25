@@ -1,0 +1,144 @@
+/* Formulario.css */
+
+/* Fondo y tipografía general */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  margin: 0;
+  padding: 20px;
+}
+
+/* Título principal */
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+/* Formulario de nueva tarea */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: 0 auto 30px;
+  padding: 15px;
+  background-color: #ffffffcc;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+input[type="text"] {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: border 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #4a90e2;
+  outline: none;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button[type="submit"] {
+  background-color: #4caf50;
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background-color: #45a049;
+}
+
+.reset-btn {
+  background-color: #2196f3;
+  color: white;
+}
+
+.reset-btn:hover {
+  background-color: #1976d2;
+}
+
+.remove-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.remove-btn:hover {
+  background-color: #d32f2f;
+}
+
+/* Mensajes */
+p.error {
+  color: #f44336;
+  font-weight: bold;
+}
+
+p.success {
+  color: #4caf50;
+  font-weight: bold;
+}
+
+/* Lista de tareas */
+.card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  margin-bottom: 15px;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+.card input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.card h4, .card p {
+  margin: 0;
+}
+
+.tachado {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Formulario de edición dentro de la tarjeta */
+.card form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.card form input[type="text"] {
+  padding: 8px;
+  font-size: 0.95rem;
+}
+
+.card form div {
+  display: flex;
+  gap: 8px;
+}
+
+.card form button {
+  flex: 1;
+}
